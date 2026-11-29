@@ -508,7 +508,7 @@ if (savedPin && prompt('🔒 Enter your 4-digit WealthFlow PIN:') !== savedPin) 
     const dlModal = document.getElementById('dlModal');
     document.getElementById('dlBtn').onclick = () => dlModal.style.display = 'flex';
     document.getElementById('clsDl').onclick = () => dlModal.style.display = 'none';
-  const isApp = !window.location.hostname.includes('netlify.app') || window.location.search.includes('app=1') || navigator.userAgent.includes('wv') || window.matchMedia('(display-mode: standalone)').matches;
+  const isApp = !window.location.hostname.includes('github.io') || window.location.search.includes('app=1') || navigator.userAgent.includes('wv') || window.matchMedia('(display-mode: standalone)').matches;
 if (isApp) {
     if (document.getElementById('dlBtn')) document.getElementById('dlBtn').remove();
     if (document.getElementById('webHero')) document.getElementById('webHero').remove();
