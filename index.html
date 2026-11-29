@@ -149,6 +149,37 @@ body.light-blur .sidebar.collapsed .nav-item:hover::after { background: rgba(255
     .main-wrap, .main-wrap.expanded { margin-left: 0 !important; width: 100% !important; }
     .mob-menu-btn { display: inline-flex !important; }
 }
+@media (max-width: 768px) {
+    .sidebar, .sidebar.collapsed {
+        position: fixed !important;
+        top: 50% !important;
+        left: 14px !important;
+        bottom: auto !important;
+        right: auto !important;
+        width: 215px !important;
+        height: auto !important;
+        max-height: 82vh !important;
+        flex-direction: column !important;
+        overflow-y: auto !important;
+        transform: translate(-140%, -50%) !important;
+        opacity: 0 !important;
+        pointer-events: none !important;
+        z-index: 9999 !important;
+    }
+    .sidebar.mob-open {
+        transform: translate(0, -50%) !important;
+        opacity: 1 !important;
+        pointer-events: auto !important;
+    }
+    .sidebar.mob-open .nav-txt, .sidebar.mob-open .sb-brand {
+        display: inline-block !important;
+    }
+    .main-wrap, .main-wrap.expanded {
+        margin-left: 0 !important;
+        padding: 12px 12px 80px !important;
+        width: 100% !important;
+    }
+}
 
     </style>
 </head>
