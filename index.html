@@ -94,6 +94,7 @@ html, body { max-width: 100vw; overflow-x: hidden; }
     *, *::before, *::after { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
 }
 /* Web-Only Hero & Pro Chart Styles */
+@media all and (display-mode: standalone) { .hero-box { display: none !important; } }
 .hero-box { background: linear-gradient(135deg, rgba(0,210,211,0.12), rgba(108,92,231,0.15)); border: 1px solid rgba(0,210,211,0.25); border-radius: 20px; padding: 28px 22px; margin-bottom: 24px; text-align: center; }
 .hero-badge { display: inline-block; background: rgba(29,209,161,0.15); color: #1dd1a1; border: 1px solid rgba(29,209,161,0.3); padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: 600; margin-bottom: 12px; }
 .hero-title { font-size: 26px; font-weight: 800; margin-bottom: 10px; line-height: 1.25; }
@@ -122,6 +123,10 @@ body.light-blur .sidebar { background: rgba(255, 255, 255, 0.55); border: 1px so
 .nav-item:hover { background: rgba(0, 210, 211, 0.14); color: var(--txt); }
 .nav-item.active { background: linear-gradient(135deg, rgba(0, 210, 211, 0.25), rgba(56, 189, 248, 0.22)); color: #00d2d3; box-shadow: 0 0 15px rgba(0, 210, 211, 0.25); }
 body.light-blur .nav-item.active { background: linear-gradient(135deg, rgba(2, 132, 199, 0.18), rgba(0, 210, 211, 0.2)); color: #0284c7; }
+body.light-blur #aiCoachBox { background: linear-gradient(90deg, rgba(2, 132, 199, 0.12), rgba(124, 58, 237, 0.1)); border-color: rgba(2, 132, 199, 0.35); }
+body.light-blur #aiCoachBox > div > div > div:first-child { color: #0284c7 !important; }
+body.light-blur #wealthRankBadge { background: rgba(217, 119, 6, 0.16) !important; border-color: rgba(180, 83, 9, 0.45) !important; color: #b45309 !important; }
+
 
 /* Glass Icon Badges, SVG Icons & Hover Tooltips */
 .nav-ico { width: 34px; height: 34px; border-radius: 10px; background: rgba(255,255,255,0.06); border: 1px solid var(--bdr); display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; color: var(--txt); }
@@ -167,7 +172,7 @@ body.light-blur .sidebar.collapsed .nav-item:hover::after { background: rgba(255
  
     
         <div id="webHero" class="hero-box">
-    <div class="hero-badge">🇱🇰 100% Free • Offline Ready • Zero Account Required</div>
+    <div class="hero-badge">100% Free • Offline Ready • Zero Account Required</div>
     <h1 class="hero-title">Master Your Savings Goals in LKR</h1>
     <p class="hero-sub">Track your vehicles, tech, and study targets with complete privacy. No bank logins, no monthly fees—install directly on Windows or Android.</p>
     <div class="hero-btns">
@@ -190,6 +195,7 @@ body.light-blur .sidebar.collapsed .nav-item:hover::after { background: rgba(255
     </div>
     </header>
    
+
 <div id="tab-goals" class="tab-pane active">
      <!-- MSN MONEY STYLE LIVE MARKET CARDS -->
 <div style="margin-bottom:18px;">
@@ -1029,6 +1035,9 @@ function updateAiCoach() {
     }
 }
 updateAiCoach();
+
+const isStandaloneApp = window.matchMedia('(display-mode: standalone)').matches || navigator.userAgent.includes('Neutralino');
+if (!isStandaloneApp && document.getElementById('webHero')) document.getElementById('webHero').style.display = 'block';
 
    </script>
   
