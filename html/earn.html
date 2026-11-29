@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to Earn Money - WealthFlow Pro</title>
+<style>
+  :root { --bg: #070a10; --card: rgba(15, 23, 42, 0.7); --bdr: rgba(255,255,255,0.12); --txt: #f8fafc; --acc: #00d2d3; }
+  * { margin: 0; padding: 0; box-sizing: border-box; font-family: sans-serif; }
+  body { background: var(--bg); color: var(--txt); padding: 20px; min-height: 100vh; }
+  .bg-blobs { position: fixed; inset: 0; z-index: -1; pointer-events: none; }
+  .blob { position: absolute; border-radius: 50%; filter: blur(80px); opacity: 0.45; }
+  .b1 { width: 400px; height: 400px; background: #00d2d3; top: -60px; left: -60px; }
+  .b2 { width: 450px; height: 450px; background: #6c5ce7; bottom: -60px; right: -60px; }
+  .container { max-width: 900px; margin: auto; }
+  header { display: flex; justify-content: space-between; align-items: center; padding-bottom: 20px; border-bottom: 1px solid var(--bdr); margin-bottom: 25px; gap: 15px; flex-wrap: wrap; }
+  .back-btn { background: var(--card); border: 1px solid var(--bdr); color: var(--txt); padding: 8px 16px; border-radius: 20px; text-decoration: none; font-weight: bold; }
+  .back-btn:hover { border-color: var(--acc); color: var(--acc); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+  .card { background: var(--card); backdrop-filter: blur(24px); border: 1px solid var(--bdr); border-radius: 18px; padding: 20px; transition: 0.3s; }
+  .card:hover { transform: translateY(-5px); border-color: var(--acc); }
+  .card h3 { color: var(--acc); margin-bottom: 10px; font-size: 18px; }
+  .card p { font-size: 14px; line-height: 1.6; opacity: 0.85; }
+    body.light-blur { --bg: #e2e8f0; --card: rgba(255, 255, 255, 0.72); --bdr: rgba(15, 23, 42, 0.12); --txt: #0f172a; --acc: #0284c7; }
+
+* { -webkit-tap-highlight-color: transparent !important; outline: none !important; transition: none !important; }
+
+</style>
+</head>
+<body>
+<div class="bg-blobs"><div class="blob b1"></div><div class="blob b2"></div></div>
+<div class="container">
+  <header>
+    <a href="index.html" class="back-btn">← Back to Tracker</a>
+    <h2 style="color:var(--acc);">💰 Smart Ways to Earn Money</h2>
+  </header>
+  <div class="grid">
+    <div class="card">
+      <h3>1. Freelancing (Fiverr & Upwork)</h3>
+      <p>Sell your digital skills like graphic design, video editing, web development, or data entry to international clients and earn in USD.</p>
+    </div>
+    <div class="card">
+      <h3>2. Content Creation & YouTube</h3>
+      <p>Start a faceless YouTube channel, TikTok, or tech blog. Monetize your audience through AdSense, sponsorships, and affiliate links.</p>
+    </div>
+    <div class="card">
+      <h3>3. Digital Products & Micro-SaaS</h3>
+      <p>Build simple web tools, Notion templates, or e-books once and sell them repeatedly online with zero inventory cost.</p>
+    </div>
+    <div class="card">
+      <h3>4. Affiliate Marketing</h3>
+      <p>Recommend useful software, gadgets, or courses using your unique referral link and earn a commission on every sale.</p>
+    </div>
+    <div class="card">
+      <h3>5. Print on Demand & E-Commerce</h3>
+      <p>Design custom t-shirts, mugs, or phone cases and sell them globally through platforms like Printify or Etsy without holding stock.</p>
+    </div>
+    <div class="card">
+      <h3>6. Online Tutoring & Paid Courses</h3>
+      <p>Teach languages, coding, or school subjects online via Zoom, or record a structured video course to sell on Udemy.</p>
+    </div>
+  </div>
+</div>
+<script>if(localStorage.getItem('wf_theme')==='light')document.body.classList.add('light-blur');</script>
+</body>
+</html>

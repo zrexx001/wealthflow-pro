@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About, Privacy & Contact - WealthFlow Pro</title>
+<style>
+  :root { --bg: #070a10; --card: rgba(15, 23, 42, 0.75); --bdr: rgba(255,255,255,0.12); --txt: #f8fafc; --acc: #00d2d3; }
+  body.light-blur { --bg: #e2e8f0; --card: rgba(255, 255, 255, 0.72); --bdr: rgba(15, 23, 42, 0.12); --txt: #0f172a; --acc: #0284c7; }
+  * { margin: 0; padding: 0; box-sizing: border-box; font-family: sans-serif; }
+  body { background: var(--bg); color: var(--txt); padding: 20px; min-height: 100vh; line-height: 1.6; }
+  .bg-blobs { position: fixed; inset: 0; z-index: -1; pointer-events: none; }
+  .blob { position: absolute; border-radius: 50%; filter: blur(80px); opacity: 0.45; }
+  .b1 { width: 400px; height: 400px; background: #00d2d3; top: -60px; left: -60px; }
+  .b2 { width: 450px; height: 450px; background: #6c5ce7; bottom: -60px; right: -60px; }
+  .container { max-width: 850px; margin: auto; }
+  header { display: flex; justify-content: space-between; align-items: center; padding-bottom: 20px; border-bottom: 1px solid var(--bdr); margin-bottom: 25px; gap: 15px; flex-wrap: wrap; }
+  .back-btn { background: var(--card); border: 1px solid var(--bdr); color: var(--txt); padding: 8px 16px; border-radius: 20px; text-decoration: none; font-weight: bold; }
+  .back-btn:hover { border-color: var(--acc); color: var(--acc); }
+  .card { background: var(--card); backdrop-filter: blur(24px); border: 1px solid var(--bdr); border-radius: 18px; padding: 22px; margin-bottom: 20px; }
+  .card h3 { color: var(--acc); margin-bottom: 10px; font-size: 19px; }
+  .card p, .card li { font-size: 14px; opacity: 0.88; margin-bottom: 8px; }
+  ul { padding-left: 20px; }
+  * { -webkit-tap-highlight-color: transparent !important; outline: none !important; transition: none !important; }
+</style>
+</head>
+<body>
+<div class="bg-blobs"><div class="blob b1"></div><div class="blob b2"></div></div>
+<div class="container">
+  <header>
+    <a href="index.html" class="back-btn">← Back to Tracker</a>
+    <h2 style="color:var(--acc);">ℹ️ About, Privacy & Contact</h2>
+  </header>
+
+  <div class="card">
+    <h3>About WealthFlow Pro</h3>
+    <p>WealthFlow Pro is a free, modern personal finance and savings goal tracker designed to help users plan their financial milestones effortlessly and discover practical ways to earn online.</p>
+  </div>
+
+  <div class="card">
+    <h3>Privacy Policy</h3>
+    <ul>
+      <li><strong>100% Local Data Storage:</strong> All your savings goals, target amounts, and deposit history are stored locally on your own device using browser LocalStorage. We do not collect or store your personal financial data on any external server.</li>
+      <li><strong>Cookies & Advertising:</strong> We may use third-party advertising networks (such as Google AdSense or Adsterra) that use cookies to serve relevant ads based on your visits.</li>
+      <li><strong>External Links:</strong> Our "How to Earn Money" section contains links to third-party platforms. We are not responsible for the privacy practices or content of external websites.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Contact Us</h3>
+    <p>Have questions, feedback, or business inquiries? Feel free to reach out to us anytime via email:</p>
+    <p style="color:var(--acc); font-weight:bold; font-size:16px;">📧 zrexx2012@gmail.com</p>
+    <p>Location: Sri Lanka</p>
+  </div>
+</div>
+<script>if(localStorage.getItem('wf_theme')==='light')document.body.classList.add('light-blur');</script>
+</body>
+</html>
