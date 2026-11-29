@@ -1,4 +1,4 @@
-const CACHE_NAME = 'wealthflow-live';
+const CACHE_NAME = 'wealthflow-v5';
 const ASSETS = ['./', './index.html', './earn.html', './info.html', './manifest.json', './icon.png'];
 
 self.addEventListener('install', e => {
